@@ -36,3 +36,15 @@ Each solution is designed to:
 <p align="center">
 Made with ❤️ by <strong>BuiltBySahil</strong>
 </p>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
+<!---LeetCode Topics End-->
