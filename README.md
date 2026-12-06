@@ -44,8 +44,13 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
+| [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Math
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
