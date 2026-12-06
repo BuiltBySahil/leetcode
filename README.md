@@ -13,8 +13,9 @@
 
 | # | Problem | Difficulty | Topic | Solution |
 |---|---------|------------|-------|----------|
-| 0001 | Two Sum | - | - | [Java](solutions/0001-two-sum/Solution.java) |
-| 0709 | To Lower Case | - | - | [Java](solutions/0709-to-lower-case/Solution.java) |
+| 0001 | Two Sum | Easy | Array, Hash Table | [Java](solutions/0001-two-sum/Solution.java) |
+| 0066 | Plus One | Easy | Array, Math | [Java](0066-plus-one/0066-plus-one.java) |
+| 0709 | To Lower Case | Easy | String | [Java](solutions/0709-to-lower-case/Solution.java) |
 
 <!-- END_TABLE -->
 ---
