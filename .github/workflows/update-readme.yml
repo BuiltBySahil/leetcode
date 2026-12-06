@@ -1,3 +1,4 @@
+
 name: Update LeetCode README
 
 on:
@@ -21,15 +22,35 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Move LeetHub folders into solutions
+        run: |
+          mkdir -p solutions
+
+          shopt -s nullglob
+
+          for folder in [0-9]*-*; do
+            if [[ -d "$folder" && "$folder" =~ ^[0-9]+- ]]; then
+              target="solutions/$folder"
+
+              mkdir -p "$target"
+              cp -a "$folder/." "$target/"
+              rm -rf "$folder"
+
+              echo "Moved $folder into solutions/"
+            fi
+          done
+
       - name: Generate README
         run: python scripts/generate_readme.py
 
-      - name: Commit README changes
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+
+          git add -A
+
           if ! git diff --cached --quiet; then
-            git commit -m "Update LeetCode problem index"
+            git commit -m "Organize LeetCode solutions and update README"
             git push
           fi
