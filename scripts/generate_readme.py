@@ -12,8 +12,6 @@ END = "<!-- END_TABLE -->"
 
 
 def get_metadata(slug):
-    """Fetch problem difficulty and topics from LeetCode."""
-
     query = """
     query getQuestionDetail($titleSlug: String!) {
         question(titleSlug: $titleSlug) {
@@ -43,7 +41,7 @@ def get_metadata(slug):
     )
 
     try:
-        with urlopen(request, timeout=15) as response:
+        with urlopen(request, timeout=20) as response:
             data = json.loads(response.read().decode("utf-8"))
 
         question = data.get("data", {}).get("question")
@@ -55,7 +53,8 @@ def get_metadata(slug):
             "title": question["title"],
             "difficulty": question["difficulty"],
             "topics": ", ".join(
-                tag["name"] for tag in question.get("topicTags", [])
+                tag["name"]
+                for tag in question.get("topicTags", [])
             )
         }
 
@@ -67,20 +66,15 @@ def get_metadata(slug):
 def collect_problems():
     problems = {}
 
-    folders = []
+    if not SOLUTIONS.exists():
+        print("Solutions folder not found.")
+        return []
 
-    # New LeetHub folders at repository root
-    for folder in Path(".").iterdir():
-        if folder.is_dir() and re.match(r"^\d+-", folder.name):
-            folders.append(folder)
+    for folder in SOLUTIONS.iterdir():
 
-    # Older solution folders
-    if SOLUTIONS.exists():
-        for folder in SOLUTIONS.iterdir():
-            if folder.is_dir() and re.match(r"^\d+-", folder.name):
-                folders.append(folder)
+        if not folder.is_dir():
+            continue
 
-    for folder in folders:
         match = re.match(r"^(\d+)-(.+)$", folder.name)
 
         if not match:
@@ -91,28 +85,28 @@ def collect_problems():
         java_files = sorted(folder.rglob("*.java"))
 
         if not java_files:
-            continue
-
-        # Prefer root LeetHub folder if duplicate problem exists
-        if number in problems:
+            print(f"No Java file found in {folder}")
             continue
 
         metadata = get_metadata(slug)
 
-        title = (
-            metadata["title"]
-            if metadata else slug.replace("-", " ").title()
-        )
-
-        difficulty = metadata["difficulty"] if metadata else "-"
-        topics = metadata["topics"] if metadata else "-"
+        if metadata:
+            title = metadata["title"]
+            difficulty = metadata["difficulty"]
+            topics = metadata["topics"] or "-"
+        else:
+            title = slug.replace("-", " ").title()
+            difficulty = "-"
+            topics = "-"
 
         solution_path = java_files[0].as_posix()
 
-        problems[number] = (
+        row = (
             f"| {number} | {title} | {difficulty} | "
             f"{topics} | [Java]({solution_path}) |"
         )
+
+        problems[number] = row
 
     return [
         problems[number]
@@ -121,10 +115,15 @@ def collect_problems():
 
 
 def update_readme():
+    if not README.exists():
+        raise FileNotFoundError("README.md not found.")
+
     readme = README.read_text(encoding="utf-8")
 
     if START not in readme or END not in readme:
-        raise ValueError("README table markers are missing.")
+        raise ValueError(
+            "START_TABLE or END_TABLE markers are missing from README."
+        )
 
     before, remaining = readme.split(START, 1)
     _, after = remaining.split(END, 1)
@@ -145,9 +144,11 @@ def update_readme():
         + after
     )
 
-    README.write_text(new_readme, encoding="utf-8")
-
-    print("README Updated Successfully!")
+    if new_readme != readme:
+        README.write_text(new_readme, encoding="utf-8")
+        print("README Updated Successfully!")
+    else:
+        print("README is already up to date.")
 
 
 if __name__ == "__main__":
