@@ -44,6 +44,7 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/BuiltBySahil/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Math
@@ -53,5 +54,6 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/BuiltBySahil/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
