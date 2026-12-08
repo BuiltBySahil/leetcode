@@ -57,4 +57,12 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/BuiltBySahil/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/BuiltBySahil/leetcode/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/BuiltBySahil/leetcode/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
