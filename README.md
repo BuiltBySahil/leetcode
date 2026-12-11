@@ -48,6 +48,7 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/BuiltBySahil/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/BuiltBySahil/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Math
 |  |
@@ -57,6 +58,7 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/BuiltBySahil/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/BuiltBySahil/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -66,4 +68,8 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/BuiltBySahil/leetcode/tree/master/0125-valid-palindrome) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/BuiltBySahil/leetcode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
