@@ -16,6 +16,7 @@
 | 0001 | Two Sum | Easy | Array, Hash Table | [Java](solutions/0001-two-sum/Solution.java) |
 | 0034 | Find First and Last Position of Element in Sorted Array | Medium | Array, Binary Search | [Java](solutions/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 0066 | Plus One | Easy | Array, Math | [Java](solutions/0066-plus-one/0066-plus-one.java) |
+| 0074 | Search a 2D Matrix | Medium | Array, Binary Search, Matrix | [Java](solutions/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java) |
 | 0125 | Valid Palindrome | Easy | Two Pointers, String | [Java](solutions/0125-valid-palindrome/0125-valid-palindrome.java) |
 | 0704 | Binary Search | Easy | Array, Binary Search | [Java](solutions/0704-binary-search/0704-binary-search.java) |
 | 0709 | To Lower Case | Easy | String | [Java](solutions/0709-to-lower-case/Solution.java) |
