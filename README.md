@@ -17,6 +17,7 @@
 | 0034 | Find First and Last Position of Element in Sorted Array | Medium | Array, Binary Search | [Java](solutions/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 0035 | Search Insert Position | Easy | Array, Binary Search | [Java](solutions/0035-search-insert-position/0035-search-insert-position.java) |
 | 0066 | Plus One | Easy | Array, Math | [Java](solutions/0066-plus-one/0066-plus-one.java) |
+| 0069 | Sqrt(x) | Easy | Math, Binary Search, Newton's Method | [Java](solutions/0069-sqrtx/0069-sqrtx.java) |
 | 0074 | Search a 2D Matrix | Medium | Array, Binary Search, Matrix | [Java](solutions/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java) |
 | 0125 | Valid Palindrome | Easy | Two Pointers, String | [Java](solutions/0125-valid-palindrome/0125-valid-palindrome.java) |
 | 0704 | Binary Search | Easy | Array, Binary Search | [Java](solutions/0704-binary-search/0704-binary-search.java) |
