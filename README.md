@@ -14,6 +14,7 @@
 | # | Problem | Difficulty | Topic | Solution |
 |---|---------|------------|-------|----------|
 | 0001 | Two Sum | Easy | Array, Hash Table | [Java](solutions/0001-two-sum/Solution.java) |
+| 0033 | Search in Rotated Sorted Array | Medium | Array, Binary Search | [Java](solutions/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 | 0034 | Find First and Last Position of Element in Sorted Array | Medium | Array, Binary Search | [Java](solutions/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 0035 | Search Insert Position | Easy | Array, Binary Search | [Java](solutions/0035-search-insert-position/0035-search-insert-position.java) |
 | 0066 | Plus One | Easy | Array, Math | [Java](solutions/0066-plus-one/0066-plus-one.java) |
