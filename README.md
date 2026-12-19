@@ -55,6 +55,7 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 | [0035-search-insert-position](https://github.com/BuiltBySahil/leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/BuiltBySahil/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0217-contains-duplicate](https://github.com/BuiltBySahil/leetcode/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Math
 |  |
@@ -86,4 +87,12 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/BuiltBySahil/leetcode/tree/master/0069-sqrtx) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/BuiltBySahil/leetcode/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/BuiltBySahil/leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
