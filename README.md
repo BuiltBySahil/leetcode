@@ -22,6 +22,7 @@
 | 0074 | Search a 2D Matrix | Medium | Array, Binary Search, Matrix | [Java](solutions/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java) |
 | 0125 | Valid Palindrome | Easy | Two Pointers, String | [Java](solutions/0125-valid-palindrome/0125-valid-palindrome.java) |
 | 0217 | Contains Duplicate | Easy | Array, Hash Table, Sorting | [Java](solutions/0217-contains-duplicate/0217-contains-duplicate.java) |
+| 0605 | Can Place Flowers | Easy | Array, Greedy | [Java](solutions/0605-can-place-flowers/0605-can-place-flowers.java) |
 | 0704 | Binary Search | Easy | Array, Binary Search | [Java](solutions/0704-binary-search/0704-binary-search.java) |
 | 0709 | To Lower Case | Easy | String | [Java](solutions/0709-to-lower-case/Solution.java) |
 
