@@ -58,6 +58,7 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 | [0066-plus-one](https://github.com/BuiltBySahil/leetcode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/BuiltBySahil/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0217-contains-duplicate](https://github.com/BuiltBySahil/leetcode/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/BuiltBySahil/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0605-can-place-flowers](https://github.com/BuiltBySahil/leetcode/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Math
@@ -73,11 +74,13 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 | [0035-search-insert-position](https://github.com/BuiltBySahil/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/BuiltBySahil/leetcode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/BuiltBySahil/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0349-intersection-of-two-arrays](https://github.com/BuiltBySahil/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/BuiltBySahil/leetcode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/BuiltBySahil/leetcode/tree/master/0125-valid-palindrome) |
+| [0349-intersection-of-two-arrays](https://github.com/BuiltBySahil/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -94,10 +97,12 @@ Made with ❤️ by <strong>BuiltBySahil</strong>
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/BuiltBySahil/leetcode/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/BuiltBySahil/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/BuiltBySahil/leetcode/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/BuiltBySahil/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Greedy
 |  |
 | ------- |
